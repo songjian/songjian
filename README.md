@@ -2,15 +2,15 @@
 
 # Hi, I'm Songjian 👋
 
-**Backend developer · Rails / Python / PHP · Building [TGFind](https://tgfind.io)**
+**Backend developer · Rails / Python / PHP · Building [TGfind](https://tgfind.io)**
 
 English · [简体中文](#简体中文)
 
-[![TGFind](https://img.shields.io/badge/TGFind-tgfind.io-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://tgfind.io) [![X](https://img.shields.io/badge/@songjian__dev-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/songjian_dev) [![Followers](https://img.shields.io/github/followers/songjian?label=Followers&style=flat-square&color=0e75b6)](https://github.com/songjian) [![Profile views](https://komarev.com/ghpvc/?username=songjian&style=flat-square&color=0e75b6)](https://github.com/songjian) [![GitHub since 2012](https://img.shields.io/badge/GitHub-since_2012-181717?style=flat-square&logo=github)](https://github.com/songjian)
+[![TGfind](https://img.shields.io/badge/TGfind-tgfind.io-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://tgfind.io) [![X](https://img.shields.io/badge/@songjian__dev-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/songjian_dev) [![Followers](https://img.shields.io/github/followers/songjian?label=Followers&style=flat-square&color=0e75b6)](https://github.com/songjian) [![Profile views](https://komarev.com/ghpvc/?username=songjian&style=flat-square&color=0e75b6)](https://github.com/songjian) [![GitHub since 2012](https://img.shields.io/badge/GitHub-since_2012-181717?style=flat-square&logo=github)](https://github.com/songjian)
 
 </div>
 
-> 🔍 **Currently building [TGFind](https://tgfind.io)** ([Overview & Feedback](https://github.com/songjian/tgfind)) — global discovery, full-text post search, traffic sources, fake-subscriber risk & restriction tracking for **public** Telegram channels, groups, and bots (1.6M+ communities across 190+ countries, built for #OSINT & data research).  
+> 🔍 **Currently building [TGfind](https://tgfind.io)** ([Overview & Feedback](https://github.com/songjian/TGfind)) — global discovery, full-text post search, traffic sources, fake-subscriber risk & restriction tracking for **public** Telegram channels, groups, and bots (1.6M+ communities across 190+ countries, built for #OSINT & data research).  
 > 📦 Open-source work: economic & financial data tools · Telegram utilities · DIY hardware.
 
 ---
@@ -31,7 +31,7 @@ English · [简体中文](#简体中文)
 
 <div align="center">
 
-<a href="https://github.com/songjian/tgfind"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=songjian&repo=tgfind&theme=github_dark&hide_border=true" alt="tgfind" /></a> <a href="https://github.com/songjian/cnstats"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=songjian&repo=cnstats&theme=github_dark&hide_border=true" alt="cnstats" /></a> <a href="https://github.com/songjian/pyeastmoney"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=songjian&repo=pyeastmoney&theme=github_dark&hide_border=true" alt="pyeastmoney" /></a> <a href="https://github.com/songjian/tg-session-export"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=songjian&repo=tg-session-export&theme=github_dark&hide_border=true" alt="tg-session-export" /></a>
+<a href="https://github.com/songjian/TGfind"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=songjian&repo=TGfind&theme=github_dark&hide_border=true" alt="TGfind" /></a> <a href="https://github.com/songjian/cnstats"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=songjian&repo=cnstats&theme=github_dark&hide_border=true" alt="cnstats" /></a>
 
 </div>
 
@@ -54,8 +54,8 @@ English · [简体中文](#简体中文)
 
 ### 📫 Connect
 
-- **X (Twitter)**: [@songjian_dev](https://x.com/songjian_dev) — sharing Telegram #OSINT workflows & building TGFind in public
-- **Product**: [tgfind.io](https://tgfind.io) · **Overview & Issues**: [songjian/tgfind](https://github.com/songjian/tgfind)
+- **X (Twitter)**: [@songjian_dev](https://x.com/songjian_dev) — sharing Telegram #OSINT workflows & building TGfind in public
+- **Product**: [tgfind.io](https://tgfind.io) · **Overview & Issues**: [songjian/TGfind](https://github.com/songjian/TGfind)
 - **GitHub**: [@songjian](https://github.com/songjian)
 - **Location**: Qingdao, China · UTC+8
 
@@ -65,7 +65,7 @@ English · [简体中文](#简体中文)
 
 你好，我是 **宋健（songjian）** 👋 —— 后端开发者（Rails / Python / PHP），2012 年加入 GitHub，坐标青岛。
 
-- 🔍 **目前在做 [TGFind](https://tgfind.io)**（[中文产品介绍](https://github.com/songjian/tgfind/blob/main/README.zh-CN.md)）：面向全球公开 Telegram 频道、群组与机器人的发现、帖子全文搜索与数据分析平台（收录 160 万+ 公开社区，支持 10 语种 AI 摘要、流量提及溯源、假粉风险评估与封禁限制监控，仅面向公开数据）。
+- 🔍 **目前在做 [TGfind](https://tgfind.io)**（[中文产品介绍](https://github.com/songjian/TGfind/blob/main/README.zh-CN.md)）：面向全球公开 Telegram 频道、群组与机器人的发现、帖子全文搜索与数据分析平台（收录 160 万+ 公开社区，支持 10 语种 AI 摘要、流量提及溯源、假粉风险评估与封禁限制监控，仅面向公开数据）。
 - 📦 **公开项目**：经济/金融数据抓取（[cnstats](https://github.com/songjian/cnstats) 160+ star · [pyeastmoney](https://github.com/songjian/pyeastmoney) · [pysse](https://github.com/songjian/pysse)）、Telegram 小工具（[tg-session-export](https://github.com/songjian/tg-session-export)）、DIY 硬件（[diy-pc-desk](https://github.com/songjian/diy-pc-desk) · [diy-phone-projector](https://github.com/songjian/diy-phone-projector)）。
 - 🛠 **日常偏好**：Neovim、SSH、自托管；2005 年写过 Classic ASP 招聘网站 [ejob](https://github.com/songjian/ejob)。
-- 📫 **联系交流**：X [@songjian_dev](https://x.com/songjian_dev) · 产品官网 [tgfind.io](https://tgfind.io) · 问题反馈 [songjian/tgfind](https://github.com/songjian/tgfind/blob/main/README.zh-CN.md)
+- 📫 **联系交流**：X [@songjian_dev](https://x.com/songjian_dev) · 产品官网 [tgfind.io](https://tgfind.io) · 问题反馈 [songjian/TGfind](https://github.com/songjian/TGfind/blob/main/README.zh-CN.md)
