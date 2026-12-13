@@ -1,71 +1,62 @@
 <div align="center">
 
-# Hi, I'm Songjian 👋
+# Hi, I'm Songjian (sj)
 
-**Backend developer · Rails / Python / PHP · Building [TGfind](https://tgfind.io)**
+**Senior Full-Stack & Data Systems Engineer · Builder of [TGfind](https://tgfind.io) & [`cnstats`](https://github.com/songjian/cnstats)**
 
-English · [简体中文](#简体中文)
+English | [简体中文](./README.zh-CN.md)
 
-[![TGfind](https://img.shields.io/badge/TGfind-tgfind.io-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://tgfind.io) [![X](https://img.shields.io/badge/@songjian__dev-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/songjian_dev) [![Followers](https://img.shields.io/github/followers/songjian?label=Followers&style=flat-square&color=0e75b6)](https://github.com/songjian) [![Profile views](https://komarev.com/ghpvc/?username=songjian&style=flat-square&color=0e75b6)](https://github.com/songjian) [![GitHub since 2012](https://img.shields.io/badge/GitHub-since_2012-181717?style=flat-square&logo=github)](https://github.com/songjian)
+[![TGfind](https://img.shields.io/badge/TGfind-tgfind.io-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://tgfind.io) [![X](https://img.shields.io/badge/@songjian__dev-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/songjian_dev) [![Followers](https://img.shields.io/github/followers/songjian?label=Followers&style=flat-square&color=0e75b6)](https://github.com/songjian) [![GitHub since 2012](https://img.shields.io/badge/GitHub-since_2012-181717?style=flat-square&logo=github)](https://github.com/songjian)
 
 </div>
-
-> 🔍 **Currently building [TGfind](https://tgfind.io)** ([Overview & Feedback](https://github.com/songjian/TGfind)) — global discovery, full-text post search, traffic sources, fake-subscriber risk & restriction tracking for **public** Telegram channels, groups, and bots (1.6M+ communities across 190+ countries, built for #OSINT & data research).  
-> 📦 Open-source work: economic & financial data tools · Telegram utilities · DIY hardware.
 
 ---
 
-### 📊 GitHub Stats
+I have been building production software since **2005**. My work focuses on **data-intensive systems, search & analytics engines, financial/economic data pipelines, and end-to-end SaaS delivery**.
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=songjian&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&disable_animations=true" alt="GitHub stats" />
-
-<img src="https://streak-stats.demolab.com?user=songjian&theme=github-dark&hide_border=true&disable_animations=true" alt="GitHub streak" />
-
-<sub>Public repositories only; private projects are not counted.</sub>
-
-</div>
-
-### 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/songjian/TGfind"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=songjian&repo=TGfind&theme=github_dark&hide_border=true" alt="TGfind" /></a> <a href="https://github.com/songjian/cnstats"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=songjian&repo=cnstats&theme=github_dark&hide_border=true" alt="cnstats" /></a>
-
-</div>
-
-### 🧰 Tech Stack
-
-![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=flat-square&logo=rubyonrails&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white) ![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white)
-
-### 🧪 A Few Fun Facts
-
-<details>
-<summary>Expand</summary>
-
-- On GitHub since **2012**
-- [cnstats](https://github.com/songjian/cnstats) has 160+ stars and is published on [PyPI](https://pypi.org/project/cn-stats/)
-- Built a Classic ASP job board back in 2005: [ejob](https://github.com/songjian/ejob)
-- Hardware tinkerer: built a DIY PC desk ([diy-pc-desk](https://github.com/songjian/diy-pc-desk)), a phone projector ([diy-phone-projector](https://github.com/songjian/diy-phone-projector)), and an Orange Pi NAS ([orange-pi-lite-nas](https://github.com/songjian/orange-pi-lite-nas))
-- Fan of Neovim, SSH, and self-hosting
-
-</details>
-
-### 📫 Connect
-
-- **X (Twitter)**: [@songjian_dev](https://x.com/songjian_dev) — sharing Telegram #OSINT workflows & building TGfind in public
-- **Product**: [tgfind.io](https://tgfind.io) · **Overview & Issues**: [songjian/TGfind](https://github.com/songjian/TGfind)
-- **GitHub**: [@songjian](https://github.com/songjian)
-- **Location**: Qingdao, China · UTC+8
+Today, I combine **20 years of backend architecture & production reliability** with **AI-native engineering workflows**—taking complex data products from 0 to 1, running them stably at scale, and turning them into real commercial systems.
 
 ---
 
-## 简体中文
+## Featured Work
 
-你好，我是 **宋健（songjian）** 👋 —— 后端开发者（Rails / Python / PHP），2012 年加入 GitHub，坐标青岛。
+### 🔎 [TGfind](https://github.com/songjian/TGfind) — Global Telegram Discovery, Search & OSINT Analytics
+*Core Architect & Lead Builder · Live at [tgfind.io](https://tgfind.io)*
 
-- 🔍 **目前在做 [TGfind](https://tgfind.io)**（[中文产品介绍](https://github.com/songjian/TGfind/blob/main/README.zh-CN.md)）：面向全球公开 Telegram 频道、群组与机器人的发现、帖子全文搜索与数据分析平台（收录 160 万+ 公开社区，支持 10 语种 AI 摘要、流量提及溯源、假粉风险评估与封禁限制监控，仅面向公开数据）。
-- 📦 **公开项目**：经济/金融数据抓取（[cnstats](https://github.com/songjian/cnstats) 160+ star · [pyeastmoney](https://github.com/songjian/pyeastmoney) · [pysse](https://github.com/songjian/pysse)）、Telegram 小工具（[tg-session-export](https://github.com/songjian/tg-session-export)）、DIY 硬件（[diy-pc-desk](https://github.com/songjian/diy-pc-desk) · [diy-phone-projector](https://github.com/songjian/diy-phone-projector)）。
-- 🛠 **日常偏好**：Neovim、SSH、自托管；2005 年写过 Classic ASP 招聘网站 [ejob](https://github.com/songjian/ejob)。
-- 📫 **联系交流**：X [@songjian_dev](https://x.com/songjian_dev) · 产品官网 [tgfind.io](https://tgfind.io) · 问题反馈 [songjian/TGfind](https://github.com/songjian/TGfind/blob/main/README.zh-CN.md)
+A global SaaS platform indexing and analyzing **1.6M+ public Telegram channels, groups, bots, and Mini Apps** across **190+ countries and regions**—built for OSINT researchers, analysts, and marketing teams.
+
+- **Data Pipeline at Scale:** Continuous collection, deduplication, and incremental indexing of millions of public entities and real-time posts.
+- **Search & AI:** Full-text post search with multi-dimensional ranking, **AI Universal Search**, and automated **10-language** AI channel summaries & diagnostics.
+- **Graph & Anti-Fraud Analytics:** Cross-channel mention/forward traffic attribution, subscriber authenticity & risk scoring (`ERR / ERR24`, abnormal drawdown & graph isolation detection), and real-time platform ban/restriction tracking.
+
+---
+
+## Open Source — Financial & Economic Data
+
+- **[`cnstats`](https://github.com/songjian/cnstats)** *(160+ ★ · [PyPI](https://pypi.org/project/cn-stats/))* — Python library & CLI for fetching China National Bureau of Statistics (NBS) macroeconomic datasets; widely used in financial data pipelines and quantitative research.
+- **[`pyeastmoney`](https://github.com/songjian/pyeastmoney)** — Python toolkit for retrieving corporate financial statements and market data from East Money.
+- **[`pysse`](https://github.com/songjian/pysse)** & **[`economic-data-tools`](https://github.com/songjian/economic-data-tools)** — Utilities for Shanghai Stock Exchange and macroeconomic data workflows.
+- **[`ctp-single-ma-strategy`](https://github.com/songjian/ctp-single-ma-strategy)** — Quantitative trading strategy practice built on China's CTP futures interface.
+
+---
+
+## Core Capabilities & Tech Stack
+
+- **Data & Search Engineering:** Large-scale public data collection, incremental indexing, full-text & semantic search, graph attribution, anomaly/fraud detection
+- **AI-Native Product Delivery:** LLM pipelines, multilingual summarization, AI-assisted full-stack architecture & rapid 0-to-1 commercial iteration
+- **Backend & Storage:** Python, Ruby on Rails, Go, PHP · PostgreSQL, Redis
+- **Frontend & Ops:** JavaScript, Vue · Docker, Linux, CI/CD, Neovim
+
+---
+
+## Open To
+
+Based in Qingdao, China (UTC+8) — working globally & remote-friendly.
+
+- **Remote Senior / Staff Full-Stack & Data Engineering roles** (AI SaaS, FinTech, OSINT, Data Infra)
+- **Technical architecture consulting** for data pipelines, search systems, and AI product delivery
+- **Transparent, well-structured product partnerships**
+
+Reach out via [X (@songjian_dev)](https://x.com/songjian_dev) or [GitHub (@songjian)](https://github.com/songjian).
+
+<sub>Still shipping code since my first web app in 2005 ([`ejob`](https://github.com/songjian/ejob)).</sub>
