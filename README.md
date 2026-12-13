@@ -34,7 +34,6 @@ A global SaaS platform indexing and analyzing **1.6M+ public Telegram channels, 
 ## Selected Open Source
 
 - **[`cnstats`](https://github.com/songjian/cnstats)** *(160+ ★ · [PyPI](https://pypi.org/project/cn-stats/))* — Python library & CLI for fetching public data from China's National Bureau of Statistics (NBS).
-- **[`pyeastmoney`](https://github.com/songjian/pyeastmoney)** & **[`pysse`](https://github.com/songjian/pysse)** — Lightweight Python data-fetching utilities for East Money and the Shanghai Stock Exchange.
 
 ---
 

@@ -34,7 +34,6 @@
 ## 精选开源项目
 
 - **[`cnstats`](https://github.com/songjian/cnstats)** *（160+ ★ · [PyPI](https://pypi.org/project/cn-stats/)）* — 获取中国国家统计局公开数据的 Python 工具库与命令行工具。
-- **[`pyeastmoney`](https://github.com/songjian/pyeastmoney)** & **[`pysse`](https://github.com/songjian/pysse)** — 获取东方财富与上交所公开数据的轻量 Python 采集工具。
 
 ---
 
