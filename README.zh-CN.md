@@ -12,7 +12,7 @@
 
 ---
 
-我从 **2005 年**开始编写生产级软件，拥有近 20 年全栈与后端工程经验，长期深耕**大规模数据采集与索引、搜索引擎与图谱分析、金融/宏观经济数据工程，以及商业 SaaS 从 0 到 1 落地**。
+我从 **2005 年**开始编写生产级软件，拥有近 20 年全栈与后端工程经验，长期深耕**大规模数据采集与索引、搜索引擎与数据分析系统，以及商业 SaaS 从 0 到 1 落地**。
 
 当下我将 **20 年系统架构与线上稳定性经验** 与 **AI 工程化工作流** 深度结合，擅长以极高人效完成复杂数据产品的架构设计、全栈开发、部署运维与商业化闭环。
 
@@ -31,12 +31,10 @@
 
 ---
 
-## 开源项目 — 金融与宏观经济数据
+## 精选开源项目
 
-- **[`cnstats`](https://github.com/songjian/cnstats)** *（160+ ★ · [PyPI](https://pypi.org/project/cn-stats/)）* — 获取中国国家统计局宏观数据的 Python 工具库，广泛应用于金融数据管道与量化研究场景。
-- **[`pyeastmoney`](https://github.com/songjian/pyeastmoney)** — 东方财富网公司财务与市场数据获取工具包。
-- **[`pysse`](https://github.com/songjian/pysse)** & **[`economic-data-tools`](https://github.com/songjian/economic-data-tools)** — 上交所数据与宏观经济数据处理工具集。
-- **[`ctp-single-ma-strategy`](https://github.com/songjian/ctp-single-ma-strategy)** — 基于国内期货 CTP 接口的量化交易策略实践。
+- **[`cnstats`](https://github.com/songjian/cnstats)** *（160+ ★ · [PyPI](https://pypi.org/project/cn-stats/)）* — 获取中国国家统计局公开数据的 Python 工具库与命令行工具。
+- **[`pyeastmoney`](https://github.com/songjian/pyeastmoney)** & **[`pysse`](https://github.com/songjian/pysse)** — 获取东方财富与上交所公开数据的轻量 Python 采集工具。
 
 ---
 
@@ -53,7 +51,7 @@
 
 坐标中国青岛（UTC+8），支持全球/国内远程协作。欢迎以下方向的联系：
 
-- **远程资深全栈 / 数据工程 / AI 应用研发岗位**（AI SaaS、金融科技、OSINT、数据基础设施）
+- **远程资深全栈 / 数据工程 / AI 应用研发岗位**（AI SaaS、搜索与数据分析、OSINT、数据基础设施）
 - **数据管道、搜索系统与 AI 产品从 0 到 1 落地的技术架构咨询**
 - **权责清晰、账目透明的技术合伙与商业产品合作**
 

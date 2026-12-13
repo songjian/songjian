@@ -12,7 +12,7 @@ English | [简体中文](./README.zh-CN.md)
 
 ---
 
-I have been building production software since **2005**. My work focuses on **data-intensive systems, search & analytics engines, financial/economic data pipelines, and end-to-end SaaS delivery**.
+I have been building production software since **2005**. My work focuses on **data-intensive systems, search & analytics engines, large-scale data pipelines, and end-to-end SaaS delivery**.
 
 Today, I combine **20 years of backend architecture & production reliability** with **AI-native engineering workflows**—taking complex data products from 0 to 1, running them stably at scale, and turning them into real commercial systems.
 
@@ -31,12 +31,10 @@ A global SaaS platform indexing and analyzing **1.6M+ public Telegram channels, 
 
 ---
 
-## Open Source — Financial & Economic Data
+## Selected Open Source
 
-- **[`cnstats`](https://github.com/songjian/cnstats)** *(160+ ★ · [PyPI](https://pypi.org/project/cn-stats/))* — Python library & CLI for fetching China National Bureau of Statistics (NBS) macroeconomic datasets; widely used in financial data pipelines and quantitative research.
-- **[`pyeastmoney`](https://github.com/songjian/pyeastmoney)** — Python toolkit for retrieving corporate financial statements and market data from East Money.
-- **[`pysse`](https://github.com/songjian/pysse)** & **[`economic-data-tools`](https://github.com/songjian/economic-data-tools)** — Utilities for Shanghai Stock Exchange and macroeconomic data workflows.
-- **[`ctp-single-ma-strategy`](https://github.com/songjian/ctp-single-ma-strategy)** — Quantitative trading strategy practice built on China's CTP futures interface.
+- **[`cnstats`](https://github.com/songjian/cnstats)** *(160+ ★ · [PyPI](https://pypi.org/project/cn-stats/))* — Python library & CLI for fetching public data from China's National Bureau of Statistics (NBS).
+- **[`pyeastmoney`](https://github.com/songjian/pyeastmoney)** & **[`pysse`](https://github.com/songjian/pysse)** — Lightweight Python data-fetching utilities for East Money and the Shanghai Stock Exchange.
 
 ---
 
@@ -53,7 +51,7 @@ A global SaaS platform indexing and analyzing **1.6M+ public Telegram channels, 
 
 Based in Qingdao, China (UTC+8) — working globally & remote-friendly.
 
-- **Remote Senior / Staff Full-Stack & Data Engineering roles** (AI SaaS, FinTech, OSINT, Data Infra)
+- **Remote Senior / Staff Full-Stack & Data Engineering roles** (AI SaaS, Search & Analytics, OSINT, Data Infra)
 - **Technical architecture consulting** for data pipelines, search systems, and AI product delivery
 - **Transparent, well-structured product partnerships**
 
