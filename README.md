@@ -23,7 +23,7 @@ Today, I combine **20 years of backend architecture & production reliability** w
 ### 🔎 [TGfind](https://github.com/songjian/TGfind) — Global Telegram Discovery, Search & OSINT Analytics
 *Core Architect & Lead Builder · Live at [tgfind.io](https://tgfind.io)*
 
-A global SaaS platform indexing and analyzing **1.6M+ public Telegram channels, groups, bots, and Mini Apps** across **190+ countries and regions**—built for OSINT researchers, analysts, and marketing teams.
+A global SaaS platform indexing and analyzing **1.6M+ public Telegram channels, groups, bots, and Mini Apps** across **190+ countries and regions**—serving **80K+ daily pageviews** and **3M+ daily requests** for OSINT researchers, analysts, and marketing teams.
 
 - **Data Pipeline at Scale:** Continuous collection, deduplication, and incremental indexing of millions of public entities and real-time posts.
 - **Search & AI:** Full-text post search with multi-dimensional ranking, **AI Universal Search**, and automated **10-language** AI channel summaries & diagnostics.
