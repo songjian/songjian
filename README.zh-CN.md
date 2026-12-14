@@ -6,7 +6,7 @@
 
 [English](./README.md) | 简体中文
 
-[![TGfind](https://img.shields.io/badge/TGfind-tgfind.io-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://tgfind.io) [![X](https://img.shields.io/badge/@songjian__dev-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/songjian_dev) [![Followers](https://img.shields.io/github/followers/songjian?label=Followers&style=flat-square&color=0e75b6)](https://github.com/songjian) [![GitHub since 2012](https://img.shields.io/badge/GitHub-since_2012-181717?style=flat-square&logo=github)](https://github.com/songjian)
+[![Website](https://img.shields.io/badge/songjian.org-181717?style=flat-square&logo=astro&logoColor=white)](https://songjian.org) [![TGfind](https://img.shields.io/badge/TGfind-tgfind.io-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://tgfind.io) [![X](https://img.shields.io/badge/@songjian__dev-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/songjian_dev) [![Followers](https://img.shields.io/github/followers/songjian?label=Followers&style=flat-square&color=0e75b6)](https://github.com/songjian) [![GitHub since 2012](https://img.shields.io/badge/GitHub-since_2012-181717?style=flat-square&logo=github)](https://github.com/songjian)
 
 </div>
 
@@ -54,6 +54,6 @@
 - **数据管道、搜索系统与 AI 产品从 0 到 1 落地的技术架构咨询**
 - **权责清晰、账目透明的技术合伙与商业产品合作**
 
-欢迎通过 [X (@songjian_dev)](https://x.com/songjian_dev) 私信或 [GitHub (@songjian)](https://github.com/songjian) 联系交流。
+欢迎通过邮件 [hi@songjian.org](mailto:hi@songjian.org)、个人网站 [songjian.org](https://songjian.org) 或 [X (@songjian_dev)](https://x.com/songjian_dev) 联系交流。
 
 <sub>自 2005 年写下第一个 Web 应用（[`ejob`](https://github.com/songjian/ejob)）以来，始终在一线构建真实可用的软件。</sub>

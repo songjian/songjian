@@ -6,7 +6,7 @@
 
 English | [简体中文](./README.zh-CN.md)
 
-[![TGfind](https://img.shields.io/badge/TGfind-tgfind.io-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://tgfind.io) [![X](https://img.shields.io/badge/@songjian__dev-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/songjian_dev) [![Followers](https://img.shields.io/github/followers/songjian?label=Followers&style=flat-square&color=0e75b6)](https://github.com/songjian) [![GitHub since 2012](https://img.shields.io/badge/GitHub-since_2012-181717?style=flat-square&logo=github)](https://github.com/songjian)
+[![Website](https://img.shields.io/badge/songjian.org-181717?style=flat-square&logo=astro&logoColor=white)](https://songjian.org) [![TGfind](https://img.shields.io/badge/TGfind-tgfind.io-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://tgfind.io) [![X](https://img.shields.io/badge/@songjian__dev-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/songjian_dev) [![Followers](https://img.shields.io/github/followers/songjian?label=Followers&style=flat-square&color=0e75b6)](https://github.com/songjian) [![GitHub since 2012](https://img.shields.io/badge/GitHub-since_2012-181717?style=flat-square&logo=github)](https://github.com/songjian)
 
 </div>
 
@@ -54,6 +54,6 @@ Based in Qingdao, China (UTC+8) — working globally & remote-friendly.
 - **Technical architecture consulting** for data pipelines, search systems, and AI product delivery
 - **Transparent, well-structured product partnerships**
 
-Reach out via [X (@songjian_dev)](https://x.com/songjian_dev) or [GitHub (@songjian)](https://github.com/songjian).
+Reach out via [hi@songjian.org](mailto:hi@songjian.org), [songjian.org](https://songjian.org), or [X (@songjian_dev)](https://x.com/songjian_dev).
 
 <sub>Still shipping code since my first web app in 2005 ([`ejob`](https://github.com/songjian/ejob)).</sub>
