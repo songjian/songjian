@@ -1,59 +1,34 @@
-<div align="center">
+<a href="https://songjian.org/"><img src="./assets/studio-en.png" width="100%" alt="Hi, I’m Songjian (sj). Full-stack and data systems engineer. Visit songjian.org"></a>
 
-# Hi, I'm Songjian (sj)
+<p align="center">
+  <strong><a href="https://songjian.org/">Portfolio</a></strong> ·
+  <a href="mailto:hi@songjian.org">hi@songjian.org</a> ·
+  <a href="https://x.com/songjian_dev">X</a> ·
+  <a href="./README.zh-CN.md">简体中文</a>
+</p>
 
-**Senior Full-Stack & Data Systems Engineer · Builder of [TGfind](https://tgfind.io) & [`cnstats`](https://github.com/songjian/cnstats)**
+I wrote my [first web app](https://github.com/songjian/ejob) in 2005. Today I build tools for working with public Telegram data, from the systems that keep millions of records up to date to the search interface people use to find a single post.
 
-English | [简体中文](./README.zh-CN.md)
+## What I’m building
 
-[![Website](https://img.shields.io/badge/songjian.org-181717?style=flat-square&logo=astro&logoColor=white)](https://songjian.org) [![TGfind](https://img.shields.io/badge/TGfind-tgfind.io-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://tgfind.io) [![X](https://img.shields.io/badge/@songjian__dev-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/songjian_dev) [![Followers](https://img.shields.io/github/followers/songjian?label=Followers&style=flat-square&color=0e75b6)](https://github.com/songjian) [![GitHub since 2012](https://img.shields.io/badge/GitHub-since_2012-181717?style=flat-square&logo=github)](https://github.com/songjian)
+### [TGfind](https://tgfind.io/) · Search and analytics for public Telegram communities
 
-</div>
+I designed and maintain TGfind. It indexes **1.6M+ channels, groups, bots, and Mini Apps** across **190+ countries and regions**. The site serves **80K+ pageviews** and handles **3M+ requests** a day.
 
----
+If a channel gains thousands of subscribers overnight, did its readership grow too? TGfind lets you compare subscriber growth with post views, then trace mentions and forwards back to the posts that drew attention. AI summaries are available in ten languages.
 
-I have been building production software since **2005**. My work focuses on **data-intensive systems, search & analytics engines, large-scale data pipelines, and end-to-end SaaS delivery**.
+[Explore TGfind](https://tgfind.io/) · [See examples on GitHub](https://github.com/songjian/TGfind)
 
-Today, I combine **20 years of backend architecture & production reliability** with **AI-native engineering workflows**—taking complex data products from 0 to 1, running them stably at scale, and turning them into real commercial systems.
+### [Telefast](https://telefast.org/) · Distributed data collection and sync
 
----
+A busy channel might publish every minute. Another might post once a week. I built Telefast to schedule updates based on activity, so collectors can spend more time on channels that have changed.
 
-## Featured Work
+Independent collectors fetch new posts. PostgreSQL stores recent data in time partitions, and older records move to Parquet archives. Developers can query the data through a read-only API.
 
-### 🔎 [TGfind](https://github.com/songjian/TGfind) — Global Telegram Discovery, Search & OSINT Analytics
-*Core Architect & Lead Builder · Live at [tgfind.io](https://tgfind.io)*
+## Open source
 
-A global SaaS platform indexing and analyzing **1.6M+ public Telegram channels, groups, bots, and Mini Apps** across **190+ countries and regions**—serving **80K+ daily pageviews** and **3M+ daily requests** for OSINT researchers, analysts, and marketing teams.
+[**cnstats**](https://github.com/songjian/cnstats) is my Python library and command-line tool for retrieving public data from China’s National Bureau of Statistics. [Install from PyPI](https://pypi.org/project/cn-stats/)
 
-- **Data Pipeline at Scale:** Continuous collection, deduplication, and incremental indexing of millions of public entities and real-time posts.
-- **Search & AI:** Full-text post search with multi-dimensional ranking, **AI Universal Search**, and automated **10-language** AI channel summaries & diagnostics.
-- **Graph & Anti-Fraud Analytics:** Cross-channel mention/forward traffic attribution, subscriber authenticity & risk scoring (`ERR / ERR24`, abnormal drawdown & graph isolation detection), and real-time platform ban/restriction tracking.
+## Get in touch
 
----
-
-## Selected Open Source
-
-- **[`cnstats`](https://github.com/songjian/cnstats)** *(160+ ★ · [PyPI](https://pypi.org/project/cn-stats/))* — Python library & CLI for fetching public data from China's National Bureau of Statistics (NBS).
-
----
-
-## Core Capabilities & Tech Stack
-
-- **Data & Search Engineering:** Large-scale public data collection, incremental indexing, full-text & semantic search, graph attribution, anomaly/fraud detection
-- **AI-Native Product Delivery:** LLM pipelines, multilingual summarization, AI-assisted full-stack architecture & rapid 0-to-1 commercial iteration
-- **Backend & Storage:** Python, Ruby on Rails, Go, PHP · PostgreSQL, Redis
-- **Frontend & Ops:** JavaScript, Vue · Docker, Linux, CI/CD, Neovim
-
----
-
-## Open To
-
-Based in Qingdao, China (UTC+8) — working globally & remote-friendly.
-
-- **Remote Senior / Staff Full-Stack & Data Engineering roles** (AI SaaS, Search & Analytics, OSINT, Data Infra)
-- **Technical architecture consulting** for data pipelines, search systems, and AI product delivery
-- **Transparent, well-structured product partnerships**
-
-Reach out via [hi@songjian.org](mailto:hi@songjian.org), [songjian.org](https://songjian.org), or [X (@songjian_dev)](https://x.com/songjian_dev).
-
-<sub>Still shipping code since my first web app in 2005 ([`ejob`](https://github.com/songjian/ejob)).</sub>
+I’m open to remote senior engineering roles, architecture consulting, and product partnerships. If you’re building a search or analytics product, [tell me what you’re working on](mailto:hi@songjian.org).

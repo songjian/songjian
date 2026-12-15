@@ -1,59 +1,34 @@
-<div align="center">
+<a href="https://songjian.org/"><img src="./assets/studio-zh.png" width="100%" alt="你好，我是宋健（sj），全栈开发者、数据系统工程师。点击访问 songjian.org"></a>
 
-# 你好，我是宋健（sj）
+<p align="center">
+  <strong><a href="https://songjian.org/">个人主页</a></strong> ·
+  <a href="mailto:hi@songjian.org">hi@songjian.org</a> ·
+  <a href="https://x.com/songjian_dev">X</a> ·
+  <a href="./README.md">English</a>
+</p>
 
-**资深全栈 & 数据系统工程师 · [TGfind](https://tgfind.io) 核心构建者 · [`cnstats`](https://github.com/songjian/cnstats) 作者**
+2005 年，我写下了[第一个 Web 应用](https://github.com/songjian/ejob)。现在我围绕 Telegram 公开数据做产品。后台要持续更新数百万条记录，前台要让人从中找到一条具体的帖子。这两端都是我的日常工作。
 
-[English](./README.md) | 简体中文
+## 我在做的产品
 
-[![Website](https://img.shields.io/badge/songjian.org-181717?style=flat-square&logo=astro&logoColor=white)](https://songjian.org) [![TGfind](https://img.shields.io/badge/TGfind-tgfind.io-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://tgfind.io) [![X](https://img.shields.io/badge/@songjian__dev-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/songjian_dev) [![Followers](https://img.shields.io/github/followers/songjian?label=Followers&style=flat-square&color=0e75b6)](https://github.com/songjian) [![GitHub since 2012](https://img.shields.io/badge/GitHub-since_2012-181717?style=flat-square&logo=github)](https://github.com/songjian)
+### [TGfind](https://tgfind.io/) · Telegram 公开数据搜索与分析
 
-</div>
+我负责 TGfind 的架构设计和日常开发。它收录了 **160 万多个公开频道、群组、机器人和小程序**，覆盖 **190 多个国家和地区**，日均浏览量超过 **8 万次**，每天处理 **300 多万次请求**。
 
----
+一个频道一夜之间多了几千名订阅者，读者也变多了吗？用 TGfind 可以对照订阅增长和帖子阅读量，再沿着提及和转发记录，找到带来关注的原帖。跨语言调研时，还可以阅读支持 10 种语言的 AI 频道摘要。
 
-我从 **2005 年**开始编写生产级软件，拥有近 20 年全栈与后端工程经验，长期深耕**大规模数据采集与索引、搜索引擎与数据分析系统，以及商业 SaaS 从 0 到 1 落地**。
+[体验 TGfind](https://tgfind.io/) · [在 GitHub 查看使用案例](https://github.com/songjian/TGfind/blob/main/README.zh-CN.md)
 
-当下我将 **20 年系统架构与线上稳定性经验** 与 **AI 工程化工作流** 深度结合，擅长以极高人效完成复杂数据产品的架构设计、全栈开发、部署运维与商业化闭环。
+### [Telefast](https://telefast.org/) · 分布式数据采集与同步
 
----
+有的频道每分钟都发帖，有的一周才更新一次。我在 Telefast 里按频道活跃度调度采集任务。活跃频道能更快更新，低频频道也少了许多无效请求。
 
-## 代表作品
+多个采集节点分头获取新帖。近期数据按时间分区存入 PostgreSQL，历史数据以 Parquet 格式归档。开发者可以通过只读 API 查询数据。
 
-### 🔎 [TGfind](https://github.com/songjian/TGfind/blob/main/README.zh-CN.md) — 全球 Telegram 公开频道/群组发现、搜索与情报分析平台
-*核心架构与研发负责人 · 线上地址：[tgfind.io](https://tgfind.io)*
+## 开源项目
 
-面向全球 OSINT 研究者、数据分析师与出海营销团队的数据情报 SaaS，覆盖 **190+ 国家/地区**、**160 万+ 公开频道、群组、Bot 与 Mini App**，日均承载 **8 万+ 真实 PV** 与 **300 万+ 请求**。
+我写了 [**cnstats**](https://github.com/songjian/cnstats)，用 Python 或命令行就能查询中国国家统计局的公开数据。[从 PyPI 安装](https://pypi.org/project/cn-stats/)
 
-- **百万级数据管道**：公开实体与海量动态帖子的持续采集、去重与增量索引。
-- **搜索与 AI 能力**：支持多维排序的公开帖子全文检索、**AI 自然语言通用搜索**，以及 **10 语种** 自动化 AI 频道摘要与诊断。
-- **图谱与反刷量风控**：跨频道转发/提及流量溯源、真假粉识别与风险评估模型（`ERR / ERR24`、异常掉量、图孤立度检测），以及 iOS/Android/全平台封禁与限制实时监控。
+## 联系我
 
----
-
-## 精选开源项目
-
-- **[`cnstats`](https://github.com/songjian/cnstats)** *（160+ ★ · [PyPI](https://pypi.org/project/cn-stats/)）* — 获取中国国家统计局公开数据的 Python 工具库与命令行工具。
-
----
-
-## 核心能力与技术栈
-
-- **数据与搜索工程**：大规模公开数据采集调度、增量索引、全文检索与语义搜索、提及图谱分析、刷量异常与风控建模
-- **AI 工程化落地**：多语种 LLM 流水线、AI 辅助全栈快速交付、线上高可用与低成本运维
-- **后端与存储**：Python, Ruby on Rails, Go, PHP · PostgreSQL, Redis
-- **前端与运维**：JavaScript, Vue · Docker, Linux, CI/CD, Neovim
-
----
-
-## 交流与合作方向
-
-坐标中国青岛（UTC+8），支持全球/国内远程协作。欢迎以下方向的联系：
-
-- **远程资深全栈 / 数据工程 / AI 应用研发岗位**（AI SaaS、搜索与数据分析、OSINT、数据基础设施）
-- **数据管道、搜索系统与 AI 产品从 0 到 1 落地的技术架构咨询**
-- **权责清晰、账目透明的技术合伙与商业产品合作**
-
-欢迎通过邮件 [hi@songjian.org](mailto:hi@songjian.org)、个人网站 [songjian.org](https://songjian.org) 或 [X (@songjian_dev)](https://x.com/songjian_dev) 联系交流。
-
-<sub>自 2005 年写下第一个 Web 应用（[`ejob`](https://github.com/songjian/ejob)）以来，始终在一线构建真实可用的软件。</sub>
+欢迎联系我，聊聊远程全栈与数据工程岗位、架构咨询或产品合作。如果你也在做搜索或数据分析产品，可以直接[给我写信](mailto:hi@songjian.org)。
