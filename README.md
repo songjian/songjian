@@ -11,6 +11,12 @@ I wrote my [first web app](https://github.com/songjian/ejob) in 2005. Today I bu
 
 ## What I’m building
 
+### [Telefast](https://telefast.org/) · Distributed data collection and sync
+
+A busy channel might publish every minute. Another might post once a week. I built Telefast to schedule updates based on activity, so collectors can spend more time on channels that have changed.
+
+Independent collectors fetch new posts. PostgreSQL stores recent data in time partitions, and older records move to Parquet archives. Developers can query the data through a read-only API.
+
 ### [TGfind](https://tgfind.io/) · Search and analytics for public Telegram communities
 
 I designed and maintain TGfind. It indexes **1.6M+ channels, groups, bots, and Mini Apps** across **190+ countries and regions**. The site serves **80K+ pageviews** and handles **3M+ requests** a day.
@@ -18,12 +24,6 @@ I designed and maintain TGfind. It indexes **1.6M+ channels, groups, bots, and M
 If a channel gains thousands of subscribers overnight, did its readership grow too? TGfind lets you compare subscriber growth with post views, then trace mentions and forwards back to the posts that drew attention. AI summaries are available in ten languages.
 
 [Explore TGfind](https://tgfind.io/) · [See examples on GitHub](https://github.com/songjian/TGfind)
-
-### [Telefast](https://telefast.org/) · Distributed data collection and sync
-
-A busy channel might publish every minute. Another might post once a week. I built Telefast to schedule updates based on activity, so collectors can spend more time on channels that have changed.
-
-Independent collectors fetch new posts. PostgreSQL stores recent data in time partitions, and older records move to Parquet archives. Developers can query the data through a read-only API.
 
 ## Open source
 
