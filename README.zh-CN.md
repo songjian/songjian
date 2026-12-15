@@ -17,6 +17,8 @@
 
 多个采集节点分头获取新帖。近期数据按时间分区存入 PostgreSQL，历史数据以 Parquet 格式归档。开发者可以通过只读 API 查询数据。
 
+[接入指南与示例](https://github.com/songjian/telefast-api/blob/main/README.zh-CN.md) · [API 文档](https://api.telefast.org/docs)
+
 ### [TGfind](https://tgfind.io/) · Telegram 公开数据搜索与分析
 
 我负责 TGfind 的架构设计和日常开发。它收录了 **160 万多个公开频道、群组、机器人和小程序**，覆盖 **190 多个国家和地区**，日均浏览量超过 **8 万次**，每天处理 **300 多万次请求**。

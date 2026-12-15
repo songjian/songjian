@@ -17,6 +17,8 @@ A busy channel might publish every minute. Another might post once a week. I bui
 
 Independent collectors fetch new posts. PostgreSQL stores recent data in time partitions, and older records move to Parquet archives. Developers can query the data through a read-only API.
 
+[API guide and examples](https://github.com/songjian/telefast-api) · [API reference](https://api.telefast.org/docs)
+
 ### [TGfind](https://tgfind.io/) · Search and analytics for public Telegram communities
 
 I designed and maintain TGfind. It indexes **1.6M+ channels, groups, bots, and Mini Apps** across **190+ countries and regions**. The site serves **80K+ pageviews** and handles **3M+ requests** a day.
